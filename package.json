@@ -1,17 +1,43 @@
 {
   "name": "@kazibee/gmail",
   "version": "0.1.0",
+  "description": "Send, receive, and manage Gmail messages, drafts, labels, filters, and attachments.",
   "type": "module",
   "main": "./src/index.ts",
+  "types": "./.kazibee/index.d.ts",
   "command": "./src/command.ts",
-  "kazibee": {
-    "description": "Send, receive, and manage Gmail messages, drafts, labels, filters, and attachments."
-  },
   "dependencies": {
     "@googleapis/drive": "^8.16.0",
     "@googleapis/gmail": "^15.0.0"
   },
   "devDependencies": {
     "@types/bun": "^1.3.8"
+  },
+  "kazibee": {
+    "manifestVersion": 1,
+    "id": "gmail",
+    "description": "Send, receive, and manage Gmail messages, drafts, labels, filters, and attachments.",
+    "brief": "List, read, send, reply, draft, label, filter, and manage Gmail messages and attachments.",
+    "tags": [
+      "google",
+      "gmail",
+      "email",
+      "messages",
+      "drafts",
+      "labels",
+      "filters",
+      "attachments"
+    ],
+    "manual": "./llm.txt",
+    "permissions": "./permissions.json",
+    "auth": {
+      "type": "oauth2",
+      "setupCommand": "login"
+    },
+    "commands": {
+      "login": {
+        "description": "Run the OAuth2 browser login flow to obtain and store Google credentials"
+      }
+    }
   }
 }

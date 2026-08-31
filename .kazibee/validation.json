@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "validator": {
+    "name": "kazibee",
+    "version": "1"
+  },
+  "package": {
+    "id": "gmail",
+    "name": "@kazibee/gmail",
+    "version": "0.1.0"
+  },
+  "artifacts": {
+    "entry": "src/index.ts",
+    "declaration": ".kazibee/index.d.ts",
+    "manual": "llm.txt",
+    "permissions": "permissions.json",
+    "command": "src/command.ts"
+  },
+  "files": [
+    {
+      "path": ".kazibee/index.d.ts",
+      "role": "declaration",
+      "bytes": 4275,
+      "sha256": "d73553431e0eee5b36328163fefc0f3b82604c55f71d4408ab9780946459df0b"
+    },
+    {
+      "path": "llm.txt",
+      "role": "manual",
+      "bytes": 5558,
+      "sha256": "d7739db24803826d3a942a824f2123e0ca6fe6fa90135c38b02fabc7be91488d"
+    },
+    {
+      "path": "package.json",
+      "role": "manifest",
+      "bytes": 1146,
+      "sha256": "acb3ff9dcfb849b8dfcf5ea25912849997f4071c494a5656811dd743a30e5a05"
+    },
+    {
+      "path": "permissions.json",
+      "role": "permissions",
+      "bytes": 222,
+      "sha256": "2a3f1122fca552a3950bc591e68087277d96816cf39bd8229b0471ab5516e9e6"
+    },
+    {
+      "path": "src/auth.ts",
+      "role": "source",
+      "bytes": 395,
+      "sha256": "df9542f676f0fd5a8422ac18bd82e8b795b746a4e3d20a0aa52b76a42bfb670f"
+    },
+    {
+      "path": "src/command.ts",
+      "role": "command",
+      "bytes": 4608,
+      "sha256": "021744dc73a3b7246c1faa236671c3631990d62cf8abf3d512b62d36562ba554"
+    },
+    {
+      "path": "src/gmail-client.ts",
+      "role": "source",
+      "bytes": 23891,
+      "sha256": "9a1c0b9fc726fd5d1abacd72c8fa9532fa88e72b518f8f413663f3a335233036"
+    },
+    {
+      "path": "src/index.ts",
+      "role": "source",
+      "bytes": 504,
+      "sha256": "227689251017e23be227adf80154d0b024c800f0f78edc05973e20435dbf1966"
+    }
+  ],
+  "contentDigest": "65c1ea86d8eea4f20175d69b6c90186a672908f198081bf6fc2bf576fb92dd65"
+}
