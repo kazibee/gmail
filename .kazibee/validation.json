@@ -38,8 +38,8 @@
     {
       "path": "permissions.json",
       "role": "permissions",
-      "bytes": 222,
-      "sha256": "2a3f1122fca552a3950bc591e68087277d96816cf39bd8229b0471ab5516e9e6"
+      "bytes": 623,
+      "sha256": "49d937559ba16bf9f0e3204b14c26e6d5ddc60e31008b6cb28c71d711aa9c6ae"
     },
     {
       "path": "src/auth.ts",
@@ -66,5 +66,5 @@
       "sha256": "227689251017e23be227adf80154d0b024c800f0f78edc05973e20435dbf1966"
     }
   ],
-  "contentDigest": "65c1ea86d8eea4f20175d69b6c90186a672908f198081bf6fc2bf576fb92dd65"
+  "contentDigest": "8bbd4fb599e6bfee31a50aac588ec2df96cfed52c5015f34cf7a38750c5c2f5b"
 }
