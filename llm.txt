@@ -9,7 +9,7 @@ Auth requirements
 - CLIENT_ID
 - CLIENT_SECRET
 - REFRESH_TOKEN
-- If auth fails, instruct user to run: kazibee gmail login
+- If auth fails, ask the user to run the login command in Settings → Tools → gmail → Commands.
 - For Drive-file attachments, login must include Drive readonly scope.
 
 Typical intents to map
@@ -122,4 +122,4 @@ Output behavior
 - For "read/summarize this email" requests, return the message content summary, not raw metadata dumps.
 - On write actions, confirm success with the returned ID/state.
 - For attachment operations, include filenames/IDs and output paths.
-- On auth errors, tell user to run: `kazibee gmail login`.
+- On auth errors, ask the user to run login in Settings → Tools → gmail → Commands.

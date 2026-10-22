@@ -4,21 +4,15 @@ Gmail tool for kazibee. Supports message read/send/reply, labels, drafts, filter
 
 ## Install
 
-```bash
-kazibee install gmail github:kazibee/gmail
-```
-
-Install globally with `-g`:
-
-```bash
-kazibee install -g gmail github:kazibee/gmail
-```
+In the Kazibee desktop app, open **Settings → Tools → Add Extension → Install** and enter
+`github:kazibee/gmail`. The app clones the latest commit and records its SHA; use **Update**
+on the extension to move to a newer commit.
 
 ## Login
 
-```bash
-kazibee gmail login
-```
+Open **Settings → Tools → gmail → Commands** and run `login`. It needs a Google OAuth app's
+`CLIENT_ID` and `CLIENT_SECRET`: set them in the extension's **Environment** tab, or pass them
+as the command's arguments (`CLIENT_ID CLIENT_SECRET`).
 
 Notes:
 - Login grants Gmail and Drive read scope used for Drive attachments.
